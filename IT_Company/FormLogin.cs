@@ -47,6 +47,7 @@ namespace IT_Company
             IsGuest = true;
             this.DialogResult = DialogResult.OK;
             this.Close();
+
         }
     }
 }
